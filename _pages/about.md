@@ -58,7 +58,7 @@ Other related links: [Github](https://github.com/JasonW375) / [Wechat](../images
     <span style="color:#000000; font-weight:bold;">EXACT: An Explainable Anomaly-aware Vision Foundation Model for Analysis of 3D Chest CT</span> <br>
     <a href="https://arxiv.org/abs/2604.24146">[Paper]</a> <br> 
     <span style="color:#b02418; font-weight:bold;">Xuguang Bai#</span>, Mingxuan Liu#*, Tongxi Song#, Yifei Chen#, Hongjia Yang, Kasidit Anmahapong, Zihan Li, Ying Zhou, Qiyuan Tian* <br>
-    <i>npj Digital Medicine.</i> 2026. (Major Revision)
+    <i>npj Digital Medicine.</i> 2026. (Accepted)
   </li>
 
   <li> 
@@ -196,6 +196,7 @@ Other related links: [Github](https://github.com/JasonW375) / [Wechat](../images
 - *2026* **ICME** — IEEE International Conference on Multimedia and Expo
 
 # 🎖 Honors and Awards
+- [[Certificate]]() *2026* **First-Class Scholarship for Comprehensive Academic Excellence**, Tsinghua University
 - [[Certificate]](https://www.imagehub.cc/image/Mxzg2R) *2025* **Second Prize of Oral Presentation**, 810th Doctoral Academic Forum (Doctoral Interdisciplinary Frontier Forum), Tsinghua University
 - [[Certificate]](https://www.imagehub.cc/image/MxmSsB) *2025* **MICCAI [VLM3D Challenge](https://vlm3dchallenge.com/challenges/) 2nd Place Winner**
 - [[Certificate]](https://www.imagehub.cc/image/ISa5ed) *2025* **First Prize in the 10th National Biomedical Engineering Innovation Design Competition**, China.
