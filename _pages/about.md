@@ -16,7 +16,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I'm first-year Master's student from [School of Biomedical Engineering](https://www.med.tsinghua.edu.cn/en/), [Tsinghua University](https://www.tsinghua.edu.cn/). My research interests include Medical Image Analysis, Multimodal Learning, and Foundation Models.
+I'm a second-year Master's student from [School of Biomedical Engineering](https://www.med.tsinghua.edu.cn/en/), [Tsinghua University](https://www.tsinghua.edu.cn/). My research interests include Medical Image Analysis, Multimodal Learning, and Foundation Models.
 
 I am very fortunate to be advised by [Prof. Qiyuan Tian](https://www.med.tsinghua.edu.cn/info/1143/2126.htm) of [Birth Lab](https://birthlab.github.io/) from [School of Biomedical Engineering](https://bme.tsinghua.edu.cn/index.htm), Tsinghua University. 
 
@@ -27,6 +27,10 @@ Other related links: [Github](https://github.com/JasonW375) / [Wechat](../images
 </a>
 
 # 🔥 News
+**2026.11.25:** 🎉🎉 [EXACT](https://arxiv.org/abs/2604.24146) was accepted for publication in [npj Digital Medicine](https://www.nature.com/npjdigitalmed/).
+
+**2026.10:** 🎉🎉 Awarded the **First-Class Comprehensive Scholarship** of Tsinghua University.
+
 **2026.07.10:** 🎉🎉 Attended the Medical Image Computing Seminar (MICS) 2026.
 
 **2026.06.03:** 🎉🎉 Attended BME 2026 (China Biomedical Engineering Conference & Medical Innovation Summit) and received the **Excellent Paper Competition Third Prize**.
@@ -36,6 +40,8 @@ Other related links: [Github](https://github.com/JasonW375) / [Wechat](../images
 **2025.12.14:** 🎉🎉 Attended the Doctoral Interdisciplinary Frontier Forum & 810th Doctoral Academic Forum (Tsinghua University) and won **Second Prize** (¥3,000). [Photo](https://www.imagehub.cc/image/MxmaAk) 
 
 **2025.11.22:** 🎉🎉 Attended the 2nd Graduate Academic Forum (School of Biomedical Engineering & School of Clinical Medicine, Tsinghua University). [Photo](https://www.imagehub.cc/image/MxZATa) 
+
+**2025.10:** 🎉🎉 Awarded the **Second-Class Comprehensive Scholarship** of Tsinghua University.
 
 **2025.09.27:** 🎉🎉 Attended MICCAI 2025 in Daejeon, South Korea; won **Second Prize** in the MICCAI [VLM3D Challenge](https://vlm3dchallenge.com/) .[Photo](https://www.imagehub.cc/image/MxZ5Rd)
 
@@ -196,8 +202,9 @@ Other related links: [Github](https://github.com/JasonW375) / [Wechat](../images
 - *2026* **ICME** — IEEE International Conference on Multimedia and Expo
 
 # 🎖 Honors and Awards
-- [[Certificate]]() *2026* **First-Class Scholarship for Comprehensive Academic Excellence**, Tsinghua University
+- [[Certificate]]() *2026* **First-Class Comprehensive Scholarship**, Tsinghua University
 - [[Certificate]](https://www.imagehub.cc/image/Mxzg2R) *2025* **Second Prize of Oral Presentation**, 810th Doctoral Academic Forum (Doctoral Interdisciplinary Frontier Forum), Tsinghua University
+- [[Certificate]]() *2025* **Second-Class Comprehensive Scholarship**, Tsinghua University
 - [[Certificate]](https://www.imagehub.cc/image/MxmSsB) *2025* **MICCAI [VLM3D Challenge](https://vlm3dchallenge.com/challenges/) 2nd Place Winner**
 - [[Certificate]](https://www.imagehub.cc/image/ISa5ed) *2025* **First Prize in the 10th National Biomedical Engineering Innovation Design Competition**, China.
 - [[Certificate]](https://www.imagehub.cc/image/IaTQmA) *2025* **Outstanding Graduate Award (Top 2%)**, Tsinghua University
